@@ -1,4 +1,4 @@
-HTTP GET
+HTTP GET in single data
 
 ```dart 
 status: Success
